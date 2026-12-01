@@ -1,0 +1,8 @@
+{
+  "name": "gptenv-loan-return-renewal-audit",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-30",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}

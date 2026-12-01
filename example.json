@@ -1,0 +1,49 @@
+{
+  "request": {
+    "today": 10,
+    "extension_days": 7,
+    "max_renewals": 2,
+    "loans": [
+      {
+        "id": "L1",
+        "title": "T1",
+        "due_day": 11,
+        "renewals": 1
+      },
+      {
+        "id": "L2",
+        "title": "T2",
+        "due_day": 11,
+        "renewals": 0
+      }
+    ],
+    "holds": [
+      "T2"
+    ],
+    "requests": [
+      "L1",
+      "L2",
+      "L1"
+    ]
+  },
+  "result": {
+    "decisions": [
+      {
+        "id": "L1",
+        "renewed": true,
+        "due_day": 18,
+        "renewals": 2
+      },
+      {
+        "id": "L2",
+        "renewed": false,
+        "reason": "active_hold"
+      },
+      {
+        "id": "L1",
+        "renewed": false,
+        "reason": "duplicate_request"
+      }
+    ]
+  }
+}
